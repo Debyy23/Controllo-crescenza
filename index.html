@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Esercizio 007</title>
+</head>
+<body>
+
+<h3>Verifica Ordine Crescente</h3>
+
+<p>Numero a: <input type="number" id="numA"></p>
+<p>Numero b: <input type="number" id="numB"></p>
+<p>Numero c: <input type="number" id="numC"></p>
+<p>Numero d: <input type="number" id="numD"></p>
+
+<button onclick="esegui()">Controlla</button>
+
+<p id="display"></p>
+
+<script>
+function esegui() {
+
+let a = Number(document.getElementById("numA").value);
+let b = Number(document.getElementById("numB").value);
+let c = Number(document.getElementById("numC").value);
+let d = Number(document.getElementById("numD").value);
+
+let risultato = "Valori inseriti: " + a + ", " + b + ", " + c + ", " + d;
+
+let risultatoSI = " - Sono in ordine crescente";
+let risultatoNO = " - Non sono in ordine crescente";
+
+if (a <= b && b <= c && c <= d) {
+risultato = risultato + risultatoSI;
+} else {
+risultato = risultato + risultatoNO;
+}
+
+document.getElementById("display").innerHTML = risultato;
+}
+</script>
+
+</body>
+</html>
